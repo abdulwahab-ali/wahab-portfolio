@@ -1,0 +1,134 @@
+{
+  "profile": {
+    "name": "Abdul Wahab Ali",
+    "shortName": "Wahab",
+    "tagline": "Software Engineering Student · Building real-world apps with AI, Machine Learning & Full-Stack tech.",
+    "role": "Software Engineering Student",
+    "specialization": "Full Stack · AI · Machine Learning",
+    "location": "Pakistan 🇵🇰",
+    "bio": "I'm Abdul Wahab Ali, a Software Engineering student from Pakistan with a strong passion for Artificial Intelligence, Machine Learning, and building full-stack web applications that solve real problems. I thrive on learning by doing — from Python CLIs to professional JavaScript dashboards, I ship projects that demonstrate both depth and range. I'm actively seeking internship and junior developer opportunities where I can contribute meaningfully and grow fast.",
+    "social": {
+      "github": "https://github.com/abdulwahab-ali",
+      "linkedin": "https://www.linkedin.com/in/abdul-wahab17",
+      "email": "wahab.dev17@gmail.com"
+    }
+  },
+  "skills": {
+    "categories": [
+      {
+        "name": "Languages",
+        "items": ["JavaScript", "Python", "C++", "Java", "TypeScript", "HTML5", "CSS3"]
+      },
+      {
+        "name": "Frontend",
+        "items": ["React.js", "Tailwind CSS", "Framer Motion", "Responsive Design"]
+      },
+      {
+        "name": "Backend",
+        "items": ["Node.js", "Express.js", "REST APIs", "JWT Auth", "MongoDB", "Mongoose"]
+      },
+      {
+        "name": "Tools & Learning",
+        "items": ["Git", "GitHub", "VS Code", "Postman", "AI / ML", "Machine Learning", "Data Structures", "Algorithms"]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "foodhash",
+      "title": "FoodHash",
+      "subtitle": "Full-stack food ordering platform",
+      "description": "A fully functional food ordering platform built from scratch — complete with multi-restaurant browsing, smart cart, real-time order tracking, localStorage persistence, secure JWT authentication, and a full admin portal with revenue analytics, menu management, and restaurant controls.",
+      "stack": ["React", "Node.js", "MongoDB", "Express", "TypeScript", "JWT"],
+      "role": "Solo Full-Stack Developer",
+      "year": "2026",
+      "link": "https://github.com/abdulwahab-ali",
+      "highlight": true,
+      "emoji": "🍔"
+    },
+    {
+      "id": "crypto-dashboard",
+      "title": "Crypto Portfolio Dashboard",
+      "subtitle": "Professional cryptocurrency tracker",
+      "description": "A professional cryptocurrency portfolio dashboard built with HTML, CSS, and JavaScript. Features live portfolio tracking, asset management, interactive charts, and a clean dark UI optimized for both desktop and mobile.",
+      "stack": ["HTML5", "CSS3", "JavaScript"],
+      "role": "Frontend Developer",
+      "year": "2026",
+      "link": "https://github.com/abdulwahab-ali/crypto-portfolio-dashboard",
+      "highlight": false,
+      "emoji": "📈"
+    },
+    {
+      "id": "task-manager",
+      "title": "Student Task Manager",
+      "subtitle": "Python CLI task management tool",
+      "description": "A clean Python command-line application for managing daily student tasks. Supports adding, viewing, and deleting tasks using core Python concepts — lists, loops, conditions, and user input — with a focus on simplicity and usability.",
+      "stack": ["Python"],
+      "role": "Developer",
+      "year": "2026",
+      "link": "https://github.com/abdulwahab-ali/student-task-manager",
+      "highlight": false,
+      "emoji": "✅"
+    }
+  ],
+  "services": [
+    {
+      "number": "01",
+      "title": "Full-Stack Web Development",
+      "description": "End-to-end web applications from UI to database. React frontends, Node.js/Express backends, MongoDB data layers.",
+      "items": ["React + TypeScript SPAs", "REST API design", "MongoDB + Mongoose", "JWT Authentication"]
+    },
+    {
+      "number": "02",
+      "title": "AI & Intelligent Systems",
+      "description": "Applying machine learning and AI concepts to build smarter applications and automate real-world processes.",
+      "items": ["ML model integration", "Data preprocessing", "AI-powered features", "Python automation"]
+    },
+    {
+      "number": "03",
+      "title": "Frontend Engineering",
+      "description": "Beautiful, responsive interfaces with smooth animations and pixel-perfect design across all devices.",
+      "items": ["Responsive layouts", "Tailwind CSS", "Framer Motion", "Interactive dashboards"]
+    },
+    {
+      "number": "04",
+      "title": "Machine Learning & AI",
+      "description": "Building intelligent systems using ML models and AI techniques to make applications smarter, faster, and more predictive.",
+      "items": ["ML model integration", "Data preprocessing", "scikit-learn / Python", "Predictive analytics"]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "quote": "Wahab's ability to ship a full-stack product like FoodHash as a student shows serious initiative. The admin portal alone is production-level thinking.",
+      "name": "Peer Developer",
+      "role": "Full-Stack Engineer",
+      "avatarColor": "#a855f7",
+      "emoji": "🚀"
+    },
+    {
+      "id": "t2",
+      "quote": "The crypto dashboard shows a strong eye for UI. Clean code, professional layout, and mobile-first thinking from day one.",
+      "name": "Tech Reviewer",
+      "role": "Frontend Specialist",
+      "avatarColor": "#ec4899",
+      "emoji": "💎"
+    },
+    {
+      "id": "t3",
+      "quote": "What impresses me is how Wahab spans Python scripting, JavaScript UIs, and full-stack MERN — very rare at this stage in a dev's journey.",
+      "name": "Classmate",
+      "role": "Software Engineering Student",
+      "avatarColor": "#f97316",
+      "emoji": "⭐"
+    },
+    {
+      "id": "t4",
+      "quote": "His GitHub README alone shows professionalism — contribution charts, trophies, live stats. He understands personal branding as a developer.",
+      "name": "Career Mentor",
+      "role": "Senior Developer",
+      "avatarColor": "#C8F135",
+      "emoji": "🎯"
+    }
+  ]
+}
